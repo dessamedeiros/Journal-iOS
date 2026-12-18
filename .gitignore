@@ -1,0 +1,15 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.ipa
+*.mobileprovision
+*.p12
+*.cer
+
+# Dados do diário nunca vão para o repositório
+Importar/
+*.store
+*.store-shm
+*.store-wal
